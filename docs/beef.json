@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-13T15:10:45.483Z",
-  "weekLabel": "week 45 2026",
-  "previousWeekLabel": "week 44 2026",
+  "generatedAt": "2026-11-26T19:21:34.146Z",
+  "weekLabel": "week 47 2026",
+  "previousWeekLabel": "week 46 2026",
   "DU": {
-    "price": 739.8,
-    "previousPrice": 738.44
+    "price": 735.07,
+    "previousPrice": 742.67
   },
   "DE": {
-    "price": 891.35,
-    "previousPrice": 883.23
+    "price": 873.54,
+    "previousPrice": 884.85
   }
 }
